@@ -33,7 +33,8 @@ RESULT:
 
 The given assembly was completed.
 
-IMAGE :<img width="1344" height="758" alt="WhatsApp Image 2026-12-20 at 4 31 57 PM (1)" src="https://github.com/user-attachments/assets/0fed4805-7dd8-4306-9f0e-7616f9094f29" />
+IMAGE :<img width="1600" height="900" alt="WhatsApp Image 2026-12-20 at 4 31 56 PM" src="https://github.com/user-attachments/assets/ccfcd452-eb6c-45c2-a0ca-65701f89f6d8" />
+
 
 
 
